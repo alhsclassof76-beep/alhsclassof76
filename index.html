@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lincoln HS ’76 – 50-Year Reunion</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{--blk:#000;--gold:#ffc845;--w:#fff;--gray:#f5f5f5;--max:900px}
+  *{box-sizing:border-box;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
+  body{background:var(--gray);color:#000}
+  a{color:var(--gold);text-decoration:none;font-weight:bold}
+  a:hover{text-decoration:underline}
+  header{background:var(--blk);color:var(--gold);padding:40px 20px;text-align:center}
+  header h1{font-size:2.4rem}
+  nav{background:var(--gold);padding:12px;text-align:center}
+  nav a{color:var(--blk);margin:0 12px;font-weight:bold}
+  section{max-width:var(--max);margin:0 auto;padding:40px 20px}
+  h2{margin-bottom:20px}
+  .btn{display:inline-block;background:var(--blk);color:var(--gold);padding:12px 24px;border-radius:4px;margin-top:10px}
+  .btn:hover{background:#333;text-decoration:none}
+  form{display:grid;gap:14px;max-width:520px}
+  input,select,textarea{width:100%;padding:10px;border:1px solid #ccc;border-radius:4px}
+  textarea{resize:vertical;min-height:100px}
+  footer{background:var(--blk);color:var(--gold);text-align:center;padding:30px 20px;font-size:.9rem}
+  /* Who’s Coming page */
+  #attendees iframe{width:100%;height:600px;border:0}
+  @media(max-width:600px){header h1{font-size:1.8rem}nav a{display:block;margin:6px 0}}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Lincoln High School Class of 1976</h1>
+  <p>50-Year Reunion&nbsp;&nbsp;|&nbsp;&nbsp;September&nbsp;26,&nbsp;2026</p>
+</header>
+
+<nav>
+  <a href="#event">Event Info</a>
+  <a href="#tickets">Tickets</a>
+  <a href="#lodging">Lodging</a>
+  <a href="#rsvp">RSVP</a>
+  <a href="#attendees">Who’s Coming</a>
+</nav>
+
+<section id="event">
+  <h2>Event Information</h2>
+  <ul>
+    <li><strong>Date:</strong> Saturday, September 26, 2026</li>
+    <li><strong>Time:</strong> 7 pm – 11 pm</li>
+    <li><strong>Place:</strong> Maggio’s Restaurant, Bar & Ballroom<br>
+        400 Second Street Pike, Southampton, PA 18966</li>
+    <li><strong>Cost:</strong> $75 per person (dinner, DJ, dancing, memories)</li>
+  </ul>
+</section>
+
+<section id="tickets">
+  <h2>Tickets – Three Ways to Pay</h2>
+
+  <p><strong>1. PayPal (credit/debit card, no account needed)</strong></p>
+  <a class="btn" href="https://www.paypal.com/donate/?hosted_button_id=YOUR_PAYPAL_BUTTON_ID" target="_blank" rel="noopener">Pay with PayPal</a>
+
+  <p style="margin-top:20px"><strong>2. Venmo (fast & free from your bank or card)</strong></p>
+  <p>Open Venmo → pay&nbsp;<strong>@Lincoln76Reunion</strong>&nbsp;→ $75 per ticket → add your name in note.</p>
+
+  <p style="margin-top:20px"><strong>3. Zelle (direct from most bank apps)</strong></p>
+  <p>Send to&nbsp;<strong>alhsclassof76@gmail.com</strong>&nbsp;→ $75 per ticket → put your name in memo.</p>
+
+  <p style="margin-top:20px;font-size:.9rem">Rather mail a check?  Email <a href="mailto:alhsclassof76@gmail.com">alhsclassof76@gmail.com</a> for the address.</p>
+</section>
+
+<section id="lodging">
+  <h2>Lodging</h2>
+  <p><strong>Holiday Inn Express & Suites – Warminster</strong><br>
+     240 Veterans Way, Warminster, PA 18974<br>
+     Phone: 215-443-4300</p>
+  <ul>
+    <li>Group name: <strong>Lincoln HS 50th Reunion</strong></li>
+    <li>Code: <strong>LHS</strong></li>
+    <li>Rate: $169 + tax per night (Fri & Sat)</li>
+    <li>Block held until <strong>August 25, 2026</strong></li>
+  </ul>
+  <a class="btn" href="https://www.ihg.com/holidayinnexpress/hotels/us/en/warminster/phlwm/hoteldetail?groupCode=LHS" target="_blank" rel="noopener">Book Hotel</a>
+</section>
+
+<section id="rsvp">
+  <h2>RSVP – Step 1 of 2</h2>
+  <p>Fill out the form → pay on the next screen → your name appears instantly on the “Who’s Coming” page.</p>
+
+  <form id="rsvpForm">
+    <label>Full Name (for badge)</label>
+    <input type="text" name="name" required>
+
+    <label>Email</label>
+    <input type="email" name="email" required>
+
+    <label>Tickets</label>
+    <select name="tickets" required>
+      <option value="1">1 ($75)</option>
+      <option value="2">2 ($150)</option>
+      <option value="3">3 ($225)</option>
+      <option value="4">4 ($300)</option>
+    </select>
+
+    <label>Guest Name(s)</label>
+    <input type="text" name="guests">
+
+    <label>Dietary or other notes</label>
+    <textarea name="notes"></textarea>
+
+    <button type="submit" class="btn">Submit RSVP</button>
+  </form>
+</section>
+
+<section id="attendees">
+  <h2>Who’s Coming</h2>
+  <p>Updated instantly as classmates RSVP:</p>
+  <iframe src="https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"></iframe>
+</section>
+
+<footer>
+  Questions?  <a href="mailto:alhsclassof76@gmail.com">alhsclassof76@gmail.com</a> |
+  <a href="mailto:rcohen806@yahoo.com">rcohen806@yahoo.com</a> |
+  <a href="mailto:cgm1126@aol.com">cgm1126@aol.com</a><br><br>
+  &copy; 2025 Lincoln HS Class of 1976
+</footer>
+
+<script>
+/* Submit RSVP → Google Sheets → public page */
+const scriptURL = 'https://script.google.com/macros/s/AKfycby9NC_ULzfROSGDbPilSrXvErWGYLiuuJRpKeRb8Ie6fA0zS54wC_6EZapOb8w4MGnnOA/exec';
+const form = document.getElementById('rsvpForm');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  fetch(scriptURL, { method:'POST', body: new FormData(form)})
+    .then(() => { alert('Thanks! Your name will appear on the “Who’s Coming” page in a few seconds.'); form.reset(); })
+    .catch(() => alert('Oops – try again or email us.'));
+});
+</script>
+
+</body>
+</html>
+
